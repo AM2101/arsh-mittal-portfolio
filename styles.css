@@ -166,11 +166,21 @@ h2 { margin-bottom: 0; font-size: clamp(34px, 4vw, 48px); font-weight: 610; lett
 .project-secondary .project-copy p { min-height: 62px; }
 .text-link { display: inline-flex; gap: 8px; margin-top: 17px; color: var(--mint); font-size: 10px; font-weight: 600; }
 .text-link:hover, .all-work-link:hover { color: #c2f9e3; }
+.other-projects { margin-top: 48px; }
+.other-projects-heading { margin-bottom: 18px; }
+.other-projects-heading .eyebrow { margin-bottom: 7px; }
+.other-projects-heading h3 { margin: 0; font-size: 21px; font-weight: 550; letter-spacing: -.035em; }
+.other-projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.other-project-card { min-height: 168px; padding: 16px; border: 1px solid var(--line); border-radius: 8px; background: rgba(255,255,255,.018); }
+.other-project-top { display: flex; justify-content: space-between; gap: 8px; color: #82929d; font-size: 8px; letter-spacing: .06em; text-transform: uppercase; }
+.other-project-card h4 { margin: 16px 0 5px; font-size: 14px; font-weight: 570; letter-spacing: -.02em; }
+.other-project-card p { min-height: 38px; margin-bottom: 0; color: #92a1ac; font-size: 10px; line-height: 1.7; }
+.other-project-card .text-link { margin-top: 12px; }
 .all-work-link { display: inline-flex; gap: 8px; margin-top: 23px; color: #a4b4bd; font-size: 11px; }
 
 .skills-section { padding-top: 100px; border-top: 1px solid var(--line); background: rgba(255,255,255,.012); }
 .skills-section .section-heading { margin-bottom: 38px; }
-.skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.skills-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
 .skill-card { min-height: 190px; padding: 20px; border: 1px solid var(--line); border-radius: 9px; background: linear-gradient(145deg, rgba(19,31,45,.8), rgba(12,21,32,.8)); }
 .skill-number { color: var(--mint); font-size: 9px; letter-spacing: .1em; }
 .skill-card h3 { margin: 14px 0 5px; font-size: 17px; font-weight: 560; }
@@ -197,6 +207,8 @@ h2 { margin-bottom: 0; font-size: clamp(34px, 4vw, 48px); font-weight: 610; lett
   .about-section { grid-template-columns: 1fr; gap: 32px; }
   .about-section .section-heading br { display: none; }
   .principles { max-width: 760px; }
+  .skills-grid { grid-template-columns: repeat(2, 1fr); }
+  .other-projects-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 700px) {
   html { scroll-padding-top: 72px; }
@@ -240,6 +252,7 @@ h2 { margin-bottom: 0; font-size: clamp(34px, 4vw, 48px); font-weight: 610; lett
   .project-visual { height: 210px; }
   .project-copy p { min-height: 0; }
   .skills-grid { grid-template-columns: 1fr; }
+  .other-projects-grid { grid-template-columns: 1fr; }
   .skill-card { min-height: 0; }
   .skill-card p { min-height: 0; }
   .contact-inner { min-height: 340px; align-items: flex-start; flex-direction: column; justify-content: center; gap: 25px; padding-top: 45px; padding-bottom: 45px; }
